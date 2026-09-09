@@ -2,7 +2,7 @@
 
 A Flask web app for tracking job applications, with OpenAI doing the boring parts: parsing job posts, drafting follow-up emails and cover letters, and spotting patterns in your applications.
 
-## Tech Stack
+## Tech Stack Used
 
 | Layer | Tech |
 |---|---|
