@@ -1,6 +1,7 @@
 const state = { apps: [], chart: null };
 
 async function fetchApps(){
+  //Test
   // Build query string for date filtering
   const startDate = document.getElementById('start-date').value;
   const endDate = document.getElementById('end-date').value;
