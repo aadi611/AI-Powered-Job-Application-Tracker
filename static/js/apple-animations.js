@@ -1,7 +1,6 @@
 /**
  * Apple-Inspired Animations & Interactions
- */
-
+ /*
 // Navbar Scroll Effect
 let lastScroll = 0;
 const navbar = document.querySelector('.navbar');
