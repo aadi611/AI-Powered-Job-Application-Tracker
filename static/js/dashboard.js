@@ -10,7 +10,6 @@ async function fetchDashboardData() {
     const stats = await statsRes.json();
     const apps = await appsRes.json();
     
-    updateStats(stats, apps);
     updateCharts(stats, apps);
     updateRecentApps(apps);
     
